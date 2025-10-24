@@ -1,0 +1,13 @@
+# Defines the Theme App Extension type
+
+uid = "4ac0ccaa-b4f1-c764-1252-d6373e3896c9d358790b"
+
+type = "theme_app_extension"
+name = "App Slider Banner Section"
+handle = "slider-banner"
+
+# Crucial: Target the 'section' area
+[[paths.blocks]]
+name = "App Slider Banner Section"
+target = "section"
+path = "blocks/slider_banner.liquid"
